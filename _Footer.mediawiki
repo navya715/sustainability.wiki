@@ -1,0 +1,4 @@
+`<footer>This Is A footer</footer>
+
+<!--To Center The Footer:-->
+<footer style="text-align: center;">This Is A Centered Footer</footer>`
